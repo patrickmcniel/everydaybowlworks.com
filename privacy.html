@@ -26,7 +26,7 @@
 <div class="wrap">
   <article class="doc">
     <h1>Privacy policy</h1>
-    <p class="updated">Last updated November 3, 2026</p>
+    <p class="updated">Last updated November 29, 2026</p>
 
     <div class="note">
       <p><strong>The short version:</strong> Your Everyday Bowl collects
@@ -40,21 +40,29 @@
     <p>Everything you enter in Your Everyday Bowl, including foods, log
     entries, personal metrics, notes, and settings, is stored in a database
     on your own device.</p>
-    <p>If you turn on iCloud sync, that database is also kept in the private
+    <p>The app's first screen asks where your data should live: synced
+    through iCloud, or on this device only. If you choose iCloud sync there,
+    or turn it on later in Settings, that database is also kept in the private
     part of your personal iCloud account so your other devices can stay up to
-    date. This private database is readable only by your devices, under your
+    date. That covers everything in it, including day notes, progress photos,
+    and readings imported from Apple Health. This private database is readable only by your devices, under your
     Apple Account. The developer cannot read it, and Apple protects it under
     the <a href="https://www.apple.com/legal/privacy/">Apple privacy
     policy</a>. Sync is optional, and the app works fully offline and signed
     out of iCloud.</p>
-    <p>The profile you fill in during setup (age, height, and similar
-    details used for suggestions) is kept on each device only. It never
-    syncs and never leaves the device.</p>
+    <p>The body details you fill in during setup (age, sex, height, and
+    similar details used for suggestions) are kept on each device only and
+    do not sync. With iCloud sync on, three setup choices do travel through
+    your iCloud so a new device starts out matching: the display name you
+    typed, your unit choices, and your accent colors. A weight typed in
+    setup is saved as a weight reading, which is stored like any other
+    reading.</p>
 
     <h2>What is never collected</h2>
     <ul>
-      <li>No account or sign-in exists, so no email address, name, or
-        password is ever requested by the app.</li>
+      <li>No account or sign-in exists, so no email address or password is
+        ever requested by the app. Setup asks for a display name; it is used
+        only to greet you in the app and is never sent to the developer.</li>
       <li>No analytics or usage data is gathered. The developer does not
         know how often the app is opened or which features are used.</li>
       <li>No advertising and no third-party advertising or tracking
@@ -67,9 +75,14 @@
     <p>Your Everyday Bowl can read personal metrics such as weight, steps,
     and sleep from Apple Health, and can write your nutrition totals back to
     it. Both directions are optional and happen only after you grant
-    permission in the standard Health access screen. Health data is handled
-    on your device through Apple's Health framework and is never sent
-    anywhere by the app.</p>
+    permission in the standard Health access screen.</p>
+    <p>A reading the app imports from Apple Health is stored with the rest
+    of your data: on your device, and also in your private iCloud if you
+    chose iCloud sync. Health data is never sent to the developer and is never used for
+    advertising. One optional feature can send a summary of it elsewhere:
+    the weekly digest, described under Optional AI features, summarizes
+    weekly averages of the metrics you track, and those can include metrics
+    imported from Apple Health.</p>
 
     <h2>Food database lookups</h2>
     <p>When you search for packaged or restaurant food, the app can query
@@ -95,14 +108,32 @@
         used to train models.</li>
       <li><strong>Your own key.</strong> You can instead connect a key you
         create yourself with an AI company (such as Anthropic, OpenAI, or
-        Google). When you use an AI feature, the photo or description you
-        provide is sent directly from your device to that company under
-        your own key and their terms. Keys are stored in your personal
-        iCloud Keychain, which the developer cannot read.</li>
+        Google). A request goes directly from your device to that company
+        under your own key and their terms. Keys are stored in your
+        personal iCloud Keychain, which the developer cannot read.</li>
     </ul>
-    <p>Either way, AI requests happen only at the moment you use an AI
-    feature, carry only what that request needs, and never pass through any
-    server run by the developer.</p>
+    <p>With your own key, each feature sends only what it needs:</p>
+    <ul>
+      <li><strong>Reading a nutrition label</strong> sends the text read
+        from your photo, and the photo or a piece of it when the text
+        cannot be read.</li>
+      <li><strong>Describing a meal</strong> can send your sentence. When
+        the sentence uses a nickname that matches no food, the names of
+        restaurants or menu items and up to 25 item names from your recent
+        log are sent with it.</li>
+      <li><strong>Estimating a meal</strong> sends your photo, your
+        description, and the names of the nutrients you track.</li>
+      <li><strong>The weekly digest</strong> sends weekly averages of the
+        nutrients and metrics you track, with their names and goals. No
+        foods, entries, or notes are sent. The digest is written once a
+        week, when you open Trends. On a device that can run Apple's
+        model, Apple's model writes it, and the averages go to your own
+        model only if Apple's model declines.</li>
+    </ul>
+    <p>Saving a key turns these features on, and each has its own switch in
+    Settings. Apart from the weekly digest, a request is made only at the
+    moment you use a feature. No request passes through any server run by
+    the developer.</p>
 
     <h2>Backups and exports</h2>
     <p>You can export a complete backup of your data at any time. Export
