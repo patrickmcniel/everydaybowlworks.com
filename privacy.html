@@ -26,7 +26,7 @@
 <div class="wrap">
   <article class="doc">
     <h1>Privacy policy</h1>
-    <p class="updated">Last updated November 29, 2026</p>
+    <p class="updated">Last updated December 20, 2026</p>
 
     <div class="note">
       <p><strong>The short version:</strong> Your Everyday Bowl collects
@@ -90,9 +90,14 @@
     Department of Agriculture, and Open Food Facts, a non-profit open
     database. These requests contain only the search text or the scanned
     barcode, never your name, your log, or anything else about you. The
-    requests are subject to those services' own policies. You can add your
-    own free USDA key in Settings, in which case your key is used for USDA
-    requests instead of the app's shared one.</p>
+    app also asks the USDA for the household measures of USDA foods you
+    have saved, such as the weight of one medium banana, and each of
+    those requests contains the food's USDA number. The requests are
+    subject to those services' own policies. You can add your own free
+    USDA key in Settings, in which case your key is used for USDA
+    requests instead of the app's shared one. The USDA issued that key
+    to your email address, so it can tell that requests made with the
+    key are yours.</p>
     <p>The app also ships with a built-in collection of restaurant menu
     items. Searching that collection happens entirely on your device.</p>
 
@@ -102,10 +107,9 @@
     similar helpers. These features are off until you set them up, and you
     choose how they run:</p>
     <ul>
-      <li><strong>Apple's models.</strong> Requests are handled on your
-        device or in Apple's Private Cloud Compute, under Apple's privacy
-        protections. Apple states that this data is not stored and is not
-        used to train models.</li>
+      <li><strong>Apple's model.</strong> Requests are handled by Apple's
+        model on the device you are using. Nothing in a request leaves
+        that device.</li>
       <li><strong>Your own key.</strong> You can instead connect a key you
         create yourself with an AI company (such as Anthropic, OpenAI, or
         Google). A request goes directly from your device to that company
@@ -122,7 +126,11 @@
         restaurants or menu items and up to 25 item names from your recent
         log are sent with it.</li>
       <li><strong>Estimating a meal</strong> sends your photo, your
-        description, and the names of the nutrients you track.</li>
+        description, the names of the nutrients you track, and the
+        definition you wrote for a nutrient of your own. Estimating
+        again, or asking a question about the estimate, sends the
+        conversation so far again, and that conversation can include
+        the photo.</li>
       <li><strong>The weekly digest</strong> sends weekly averages of the
         nutrients and metrics you track, with their names and goals. No
         foods, entries, or notes are sent. The digest is written once a
@@ -158,6 +166,7 @@
     <nav>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy policy</a>
+      <a href="terms.html">Terms</a>
     </nav>
   </div>
 </footer>
